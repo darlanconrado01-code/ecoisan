@@ -1,0 +1,28 @@
+Erro de conexão: error: Tenant or user not found
+    at parseErrorMessage (D:\sistemas\EcoIsan\node_modules\pg-protocol\src\parser.ts:394:9)
+    at Parser.handlePacket (D:\sistemas\EcoIsan\node_modules\pg-protocol\src\parser.ts:212:19)
+    at Parser.parse (D:\sistemas\EcoIsan\node_modules\pg-protocol\src\parser.ts:105:30)
+    at Socket.<anonymous> (D:\sistemas\EcoIsan\node_modules\pg-protocol\src\index.ts:7:48)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 52,
+  severity: 'FATAL',
+  code: 'XX000',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: undefined,
+  line: undefined,
+  routine: undefined
+}

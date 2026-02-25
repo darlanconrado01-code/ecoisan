@@ -1,0 +1,10 @@
+                            )}
+                          </tbody>
+                          </table>
+                        </div>
+                      </div>
+                    </motion.div>
+                  )}
+                  </AnimatePresence>
+              {/* Bulk Actions Bar */}
+              <AnimatePresence>

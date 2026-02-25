@@ -1,0 +1,10 @@
+Using connection string: postgresql://supabase:****@supabaseisan.ecossistemad3.com.br:5432/supabase
+
+--- Test 1: Direct ---
+❌ Failed Test 1: Tenant or user not found
+
+--- Test 2: SSL Reject Unauthorized ---
+❌ Failed Test 2: The server does not support SSL connections
+
+--- Test 3: Parsed Params ---
+❌ Failed Test 3: Tenant or user not found

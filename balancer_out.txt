@@ -1,0 +1,8 @@
+Error: Mismatched tag. Found </motion.div> on line 1053, but expected </div> (opened on line 897).
+Error: Mismatched tag. Found </motion.section> on line 1103, but expected </motion.div> (opened on line 890).
+Error: Mismatched tag. Found </motion.div> on line 1205, but expected </div> (opened on line 1136).
+Error: Mismatched tag. Found </motion.section> on line 1551, but expected </motion.div> (opened on line 1114).
+Error: Mismatched tag. Found </div> on line 1982, but expected </motion.section> (opened on line 1105).
+Unclosed tags:
+div opened on line 645
+motion.section opened on line 711

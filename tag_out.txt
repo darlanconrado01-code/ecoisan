@@ -1,0 +1,6 @@
+Divs: { opening: 147, closing: 145 }
+Tables: { opening: 3, closing: 3 }
+Tbodys: { opening: 3, closing: 3 }
+Motion Divs: { opening: 12, closing: 12 }
+Motion Sections: { opening: 4, closing: 4 }
+Tables headers: { opening: 3, closing: 3 }
